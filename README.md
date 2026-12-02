@@ -13,7 +13,7 @@ To rebase an existing atomic Fedora installation to the latest build:
 
 - First rebase to the unsigned image, to get the proper signing keys and policies installed:
   ```
-  bootc switch ghcr.io/yuri817106/meteoroid-os:latest
+  bootc switch ghcr.io/yuri817106/murasame-os:latest
   ```
 - Reboot to complete the rebase:
   ```
@@ -21,7 +21,7 @@ To rebase an existing atomic Fedora installation to the latest build:
   ```
 - Then rebase to the signed image, like so:
   ```
-  bootc switch --enforce-container-sigpolicy ghcr.io/yuri817106/meteoroid-os:latest
+  bootc switch --enforce-container-sigpolicy ghcr.io/yuri817106/murasame-os:latest
   ```
 - Reboot again to complete the installation
   ```

@@ -1,0 +1,30 @@
+modules:
+  - type: brew
+    brew-analytics: false
+  - type: dnf
+    repos:
+      cleanup: true
+      copr:
+        - atim/starship
+      files: 
+        - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
+    install:
+      packages:
+        - doas
+        - zsh
+        - stow
+        - starship
+        - vim
+        - neovim
+        - fzf
+        - eza
+        - lazygit
+        - fastfetch
+        - btop
+        - distrobox
+        - rclone
+        - tailscale
+  - type: systemd
+    system:
+      enabled:
+        - tailscaled.service

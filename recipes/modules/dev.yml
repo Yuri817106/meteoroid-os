@@ -1,0 +1,15 @@
+modules:
+  - type: dnf
+    install:
+      packages:
+        - perl
+        - gcc-c++
+        - meson
+        - ninja
+        - clang
+        - clang-devel
+        - go
+        - gopls
+    group-install:
+      packages:
+        - development-tools

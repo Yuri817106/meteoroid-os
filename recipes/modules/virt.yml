@@ -1,0 +1,10 @@
+modules:
+  - type: dnf
+    install:
+      packages:
+        - qemu
+        - "@virtualization"
+  - type: systemd
+    system:
+      enabled:
+        - libvirtd.service

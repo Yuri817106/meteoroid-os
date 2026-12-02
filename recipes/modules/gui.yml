@@ -1,0 +1,26 @@
+modules:
+  - type: dnf
+    repos:
+      cleanup: true
+      files:
+        - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
+      copr:
+        - scottames/ghostty
+        - apicalshark/fcitx5-mcbopomofo
+      keys:
+        - https://brave-browser-rpm-release.s3.brave.com/brave-core.asc
+      nonfree: rpmfusion
+    install:
+      packages:
+        - brave-origin
+        - foot
+        - kitty
+        - ghostty
+        - rofi
+        - mpv
+        - fcitx5
+        - fcitx5-mcbopomofo
+    remove:
+      packages:
+        - firefox
+        - firefox-langpacks # also remove firefox dependency (not required for all packages, this is a special case)

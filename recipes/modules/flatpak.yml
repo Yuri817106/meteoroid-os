@@ -1,0 +1,13 @@
+type: default-flatpaks
+configurations:
+  - notify: false
+    scope: system
+    install:
+      - io.github.kolunmi.Bazaar # Flatpak Store
+      - com.github.tchx84.Flatseal # Flatpak Setting
+      - it.mijorus.gearlever # AppImages Manager
+      - io.missioncenter.MissionCenter
+      - io.github.peazip.PeaZip
+      - com.github.wwmm.easyeffects
+      - md.obsidian.Obsidian
+      - org.gnome.Evince
