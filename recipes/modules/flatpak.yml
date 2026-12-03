@@ -11,3 +11,4 @@ configurations:
       - com.github.wwmm.easyeffects
       - md.obsidian.Obsidian
       - org.gnome.Evince
+      - io.github.diegopvlk.Cine

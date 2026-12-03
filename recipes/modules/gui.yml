@@ -16,7 +16,6 @@ modules:
         - foot
         - ghostty
         - rofi
-        - mpv
         - fcitx5
         - fcitx5-mcbopomofo
     remove:
