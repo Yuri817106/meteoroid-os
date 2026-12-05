@@ -12,8 +12,8 @@ image-version: latest
 modules:
   - type: os-release
     properties:
-      NAME: Shorekeeper 
-      PRETTY_NAME: Shorekeeper (Fedora Atomic)
+      NAME: Shorekeeper OS
+      PRETTY_NAME: Shorekeeper OS (Fedora Atomic)
       VARIANT: KDE Edition
       VARIANT_ID: kde
       ID: fedora
