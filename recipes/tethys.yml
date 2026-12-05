@@ -1,0 +1,38 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+# image will be published to ghcr.io/<user>/<name>
+name: tethys
+# description will be included in the image's metadata
+description: Workstation System for Nvidia
+
+# the base image to build on top of (FROM) and the version tag to use
+base-image: ghcr.io/ublue-os/kinoite-main
+image-version: latest
+
+modules:
+  - type: os-release
+    properties:
+      NAME: Tethys OS
+      PRETTY_NAME: Tethys OS (Fedora Atomic)
+      VARIANT: KDE Edition
+      VARIANT_ID: kde
+      ID: fedora
+      ID_LIKE: fedora
+  - type: systemd
+    system:
+      disabled:
+        - rpm-ostreed-automatic.timer
+
+  - from-file: modules/base.yml
+  - from-file: modules/cli.yml
+  - from-file: modules/gui.yml
+  - from-file: modules/dev.yml
+  - from-file: modules/kde.yml
+  - from-file: modules/virt.yml
+  - from-file: modules/flatpak.yml
+  - from-file: modules/gaming.yml
+  - from-file: modules/nvidia.yml
+
+  - type: initramfs # regenerate initramfs at build time so plymouth theme changes land in the image
+    
+  - type: signing # this sets up the proper policy & signing files for signed images to work fully
