@@ -15,6 +15,7 @@ modules:
         - foot
         - ghostty
         - rofi
+        - waybar
         - fcitx5
         - fcitx5-mcbopomofo
     remove:
