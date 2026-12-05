@@ -11,6 +11,7 @@ modules:
         - steam
         - gamescope
         - mangohud
+        - gamemode
         - vulkan-tools
         - faugus-launcher
   - type: default-flatpaks
