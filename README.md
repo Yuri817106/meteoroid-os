@@ -1,5 +1,5 @@
 Not Gaming
-installed:
+- installed:
   ```
   bootc switch ghcr.io/yuri817106/shorekeeper:latest
   ```
@@ -18,7 +18,7 @@ installed:
 
 ---
 AMD Gaming
-installed:
+- installed:
   ```
   bootc switch ghcr.io/yuri817106/aemeath:latest
   ```

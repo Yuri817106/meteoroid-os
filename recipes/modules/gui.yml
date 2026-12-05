@@ -9,7 +9,6 @@ modules:
         - apicalshark/fcitx5-mcbopomofo
       keys:
         - https://brave-browser-rpm-release.s3.brave.com/brave-core.asc
-      nonfree: rpmfusion
     install:
       packages:
         - brave-origin
