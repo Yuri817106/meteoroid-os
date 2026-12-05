@@ -1,0 +1,23 @@
+modules:
+  - type: dnf
+    repos:
+      cleanup: true
+      copr:
+        - faugus/faugus-launcher
+      nonfree: rpmfusion
+    install:
+      packages:
+        - steam
+        - gamescope
+        - mangohud
+        - vulkan-tools
+        - faugus-launcher
+  - type: default-flatpaks
+    configurations:
+      - notify: false
+        scope: system
+        install:
+          - org.freedesktop.Platform.VulkanLayer.MangoHud//24.08
+          - org.freedesktop.Platform.VulkanLayer.MangoHud//25.08
+          - com.vysp3r.ProtonPlus
+          - org.prismlauncher.PrismLauncher
