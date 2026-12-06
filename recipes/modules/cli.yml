@@ -24,7 +24,6 @@ modules:
         - distrobox
         - rclone
         - tailscale
-        - fuse-lib
   - type: systemd
     system:
       enabled:
