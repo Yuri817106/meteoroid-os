@@ -6,8 +6,6 @@ modules:
         - https://negativo17.org/repos/fedora-steam.repo
       copr:
         - faugus/faugus-launcher
-      keys:
-        - https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/latest/download/RPM-GPG-KEY-heroic.asc
     install:
       packages:
         - steam
