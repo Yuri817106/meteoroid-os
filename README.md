@@ -36,7 +36,7 @@
   ```
 
 ---
-3. Gaming System for Nvidia (Not Complete)
+3. Gaming System for Nvidia (Incomplete)
 - installed:
   ```
   bootc switch ghcr.io/yuri817106/denia:latest
@@ -55,7 +55,7 @@
   ```
 
 ---
-4. Workstation System for AMD (Not Complete)
+4. Workstation System for AMD (Incomplete)
 - installed:
   ```
   bootc switch ghcr.io/yuri817106/shorekeeper:latest
@@ -74,7 +74,7 @@
   ```
 
 ---
-5. Workstation System for Nvidia (Not Complete)
+5. Workstation System for Nvidia (Incomplete)
 - installed:
   ```
   bootc switch ghcr.io/yuri817106/tethys:latest
@@ -98,5 +98,5 @@
 These images are signed with [Sigstore](https://www.sigstore.dev/)'s [cosign](https://github.com/sigstore/cosign). You can verify the signature by downloading the `cosign.pub` file from this repo and running the following command:
 
 ```bash
-cosign verify --key cosign.pub ghcr.io/yuri817106/meteoroid-os
+cosign verify --key cosign.pub ghcr.io/yuri817106/<os-name>
 ```
