@@ -26,9 +26,3 @@ if echo "$CHECK_OUTPUT" | grep -Eqi 'NOKEY|MISSING|BAD|NOT OK'; then
 fi
 
 dnf install -y "$WORKDIR/heroic.rpm"
-
-if [ -d /var/opt/Heroic ]; then
-  mkdir -p /usr/lib/opt
-  mv /var/opt/Heroic /usr/lib/opt/Heroic
-  echo "L+ /var/opt/Heroic - - - - /usr/lib/opt/Heroic" > /usr/lib/tmpfiles.d/heroic-optfix.conf
-fi
