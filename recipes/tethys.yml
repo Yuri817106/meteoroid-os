@@ -22,6 +22,9 @@ modules:
     system:
       disabled:
         - rpm-ostreed-automatic.timer
+  - type: akmods
+    base: main
+    nvidia-driver: nvidia-open
 
   - from-file: modules/base.yml
   - from-file: modules/cli.yml
@@ -31,7 +34,6 @@ modules:
   - from-file: modules/virt.yml
   - from-file: modules/flatpak.yml
   - from-file: modules/gaming.yml
-  - from-file: modules/nvidia.yml
 
   - type: initramfs # regenerate initramfs at build time so plymouth theme changes land in the image
     

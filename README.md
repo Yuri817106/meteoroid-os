@@ -36,7 +36,7 @@
   ```
 
 ---
-3. Gaming System for Nvidia (Incomplete)
+3. Gaming System for Nvidia
 - installed:
   ```
   bootc switch ghcr.io/yuri817106/denia:latest
