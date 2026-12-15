@@ -4,8 +4,11 @@ modules:
       packages:
         - kate
         - gwenview
-        - fedora-logos
     remove:
       packages:
         - kwrite
-        - generic-logos
+    replace:
+    - from-repo: fedora
+      packages:
+        - old: generic-logos
+          new: fedora-logos
