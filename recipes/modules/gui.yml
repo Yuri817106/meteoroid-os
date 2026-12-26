@@ -4,6 +4,7 @@ modules:
       cleanup: true
       files:
         - https://brave-browser-rpm-release.s3.brave.com/brave-browser.repo
+        - https://codeberg.org/api/packages/GramEditor/rpm.repo
       copr:
         - scottames/ghostty
         - apicalshark/fcitx5-mcbopomofo
@@ -12,6 +13,7 @@ modules:
     install:
       packages:
         - brave-origin
+        - gram
         - foot
         - ghostty
         - rofi
