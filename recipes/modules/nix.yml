@@ -1,9 +1,4 @@
 modules:
-  - type: systemd
-    system:
-      enabled:
-        - nix.mount
-
   - type: dnf
     install:
       packages:
