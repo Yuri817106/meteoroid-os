@@ -28,7 +28,6 @@ modules:
   - from-file: modules/gui.yml
   - from-file: modules/dev.yml
   - from-file: modules/kde.yml
-  - from-file: modules/nix.yml
   - from-file: modules/virt.yml
   - from-file: modules/flatpak.yml
   - from-file: modules/gaming.yml
