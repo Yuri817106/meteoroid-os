@@ -1,0 +1,16 @@
+modules:
+  - type: systemd
+    system:
+      enabled:
+        - nix.mount
+
+  - type: dnf
+    install:
+      packages:
+        - nix
+        - nix-daemon
+
+  - type: systemd
+    system:
+      enabled:
+        - nix-daemon
