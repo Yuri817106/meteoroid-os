@@ -8,8 +8,6 @@ modules:
         - ninja
         - clang
         - clang-devel
-        - go
-        - gopls
     group-install:
       packages:
         - development-tools
