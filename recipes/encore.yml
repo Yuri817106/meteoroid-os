@@ -22,16 +22,13 @@ modules:
     system:
       disabled:
         - rpm-ostreed-automatic.timer
-  - type: script
-    snippets:
-      - mkdir -p /var/nix
-      - ln -s /var/nix /nix
 
   - from-file: modules/base.yml
   - from-file: modules/cli.yml
   - from-file: modules/gui.yml
   - from-file: modules/dev.yml
   - from-file: modules/kde.yml
+  - from-file: modules/nix.yml
   - from-file: modules/virt.yml
   - from-file: modules/flatpak.yml
   - from-file: modules/container.yml
