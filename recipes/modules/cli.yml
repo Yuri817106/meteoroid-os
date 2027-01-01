@@ -25,7 +25,6 @@ modules:
         - distrobox
         - rclone
         - tailscale
-        - podman-compose
   - type: systemd
     system:
       enabled:
