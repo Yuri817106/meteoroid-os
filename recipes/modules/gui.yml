@@ -21,6 +21,7 @@ modules:
         - fcitx5
         - fcitx5-mcbopomofo
         - fcitx5-chinese-addons
+        - gnome-boxes
     remove:
       packages:
         - firefox
