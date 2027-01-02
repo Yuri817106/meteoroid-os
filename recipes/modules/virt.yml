@@ -2,9 +2,30 @@ modules:
   - type: dnf
     install:
       packages:
-        - qemu
-        - "@virtualization"
-  - type: systemd
-    system:
-      enabled:
-        - libvirtd.service
+        # QEMU and KVM
+        - qemu-kvm
+        - qemu-img
+
+        # Libvirt virtualization management
+        - libvirt
+        - libvirt-client
+        - virt-install
+        - virt-viewer
+        - virt-manager
+
+        # Virtual networking
+        - libvirt-daemon-config-network
+        - dnsmasq
+
+        # UEFI firmware for virtual machines
+        - edk2-ovmf
+
+        # Storage and utilities
+        - guestfs-tools
+        - libguestfs-tools
+        - swtpm
+        - bridge-utils
+
+        # Additional virtualization utilities
+        - virt-top
+        - libvirt-nss
