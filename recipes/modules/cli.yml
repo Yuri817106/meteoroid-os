@@ -11,12 +11,11 @@ modules:
     install:
       packages:
         - jq
-        - doas
         - zsh
-        - stow
         - vim
         - btop
-        - distrobox
+        - doas
+        - stow
         - rclone
         - tailscale
   - type: systemd
